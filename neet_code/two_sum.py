@@ -29,15 +29,3 @@ class TwoSum:
 sol = TwoSum([1,2,3,4],7)            
 result = sol.execute()
 print(result)
-
-
-
-# Reference solution: one pass, O(n) time, O(n) space
-def two_sum_one_pass(nums: list[int], target: int) -> tuple[int, int]:
-    seen = {}  # number -> index, only for numbers already passed
-    for i, num in enumerate(nums):
-        needed = target - num
-        if needed in seen:
-            return (seen[needed], i)
-        seen[num] = i  # add after the check, so num cannot pair with itself
-    return (-1, -1)
