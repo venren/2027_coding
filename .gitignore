@@ -1,0 +1,16 @@
+.venv/*
+__pycache__/
+.pytest_cache/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.env
+data/
+*.parquet
+~lock.*
+tracker.backup-*.ods
+
+# private
+GOAL.md
